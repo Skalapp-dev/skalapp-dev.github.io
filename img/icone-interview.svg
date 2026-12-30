@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="36 14 340 282">
+  <defs>
+    <g id="micro">
+      <path d="M-25 8 L-15 122 Q-14 132 -4 132 H4 Q14 132 15 122 L25 8 Z"/>
+      <rect x="-37" y="-8" width="74" height="20" rx="10"/>
+      <path d="M-35 -14 V-38 A35 35 0 0 1 35 -38 V-14 Z"/>
+    </g>
+    <path id="bulle" d="M92 40 H270 A34 34 0 0 1 304 74 V150 A34 34 0 0 1 270 184 H168 L122 226 V184 H92 A34 34 0 0 1 58 150 V74 A34 34 0 0 1 92 40 Z"/>
+  </defs>
+  <!-- bulle de parole -->
+  <use href="#bulle" fill="#006BAA" stroke="#006BAA" stroke-width="30" stroke-linejoin="round"/>
+  <use href="#bulle" fill="#006BAA" stroke="#fff" stroke-width="11" stroke-linejoin="round"/>
+  <g stroke="#fff" stroke-width="13" stroke-linecap="round">
+    <path d="M100 98 V126M128 80 V144M156 92 V132M184 72 V152"/>
+  </g>
+  <!-- micro à main -->
+  <g transform="translate(274 146) rotate(-32)">
+    <use href="#micro" fill="#006BAA" stroke="#006BAA" stroke-width="42" stroke-linejoin="round"/>
+    <use href="#micro" fill="#fff" stroke="#fff" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M-22 -34 H22M-22 -50 H22M-10 -64 V-22M10 -64 V-22" stroke="#006BAA" stroke-width="5" stroke-linecap="round"/>
+    <path d="M-34 2 H34" stroke="#006BAA" stroke-width="6"/>
+    <rect x="-5" y="34" width="10" height="26" rx="5" fill="#006BAA"/>
+  </g>
+</svg>
