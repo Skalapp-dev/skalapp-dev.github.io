@@ -14,92 +14,30 @@
 <link rel="icon" href="img/9b91fee4879e46bf6ab7fd3305aaa173.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&amp;display=swap">
-<style>
-body{margin:0;background:#05070a}
-.k{margin:0 0 6px;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#838A92}
-.h2{margin:0 0 24px;font-size:32px;font-weight:700;letter-spacing:-.02em}
-.sec{max-width:1100px;margin:0 auto;padding:40px 20px 48px}
-.glass{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.10);border-radius:22px;box-shadow:inset 0 1px 0 rgba(255,255,255,.14)}
-.p{margin:0;font-size:15px;line-height:1.6;color:#C4C9D0}
-.todo{color:#4FB4FF}
-.chip{font-size:12px;font-weight:600;color:#C4C9D0;padding:6px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.10);background:rgba(255,255,255,.055)}
-.day{padding:16px;min-height:150px}
-.day b{display:block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#838A92;margin-bottom:10px}
-.tag{display:inline-block;font-size:11px;font-weight:700;padding:3px 8px;border-radius:999px;background:#0C5A97;color:#F4F5F6;margin-bottom:8px}
-.day p{margin:0;font-size:14px;line-height:1.45;color:#F4F5F6}
-.num{font-size:40px;font-weight:800;letter-spacing:-.03em;margin:0}
-.lg{display:flex;align-items:center;gap:8px;font-size:13px;color:#C4C9D0}
-.dot{width:12px;height:12px;border-radius:4px;display:inline-block}
-.it{display:block;font-size:12.5px;line-height:1.35;font-weight:600;padding:7px 9px;border-radius:10px;margin-top:6px;color:#F4F5F6}
-.bl{background:rgba(20,137,222,.22);border-left:3px solid #1489DE}
-.rd{background:rgba(229,72,77,.18);border-left:3px solid #E5484D}
-.yl{background:rgba(245,200,66,.16);border-left:3px solid #F5C842}
-.vi{background:rgba(145,70,255,.2);border-left:3px solid #9146FF}
-.col{padding:12px;min-height:170px}
-.col b{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#838A92;margin-bottom:4px}
-</style>
-<style>
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-a{color:inherit}
-img{max-width:100%}
-.lnkw{color:inherit;text-decoration:none}
-.lnkw:hover,.more:hover,.card:hover .t{text-decoration:underline}
-nav a{text-decoration:none}
-@media (max-width:860px){
-  nav{flex-wrap:wrap;border-radius:22px!important;padding:10px 12px!important}
-  nav>div:nth-child(2){order:3;width:100%;overflow-x:auto;white-space:nowrap;justify-content:space-between}
-  [style*="repeat(2,1fr)"],[style*="repeat(3,1fr)"],[style*="1fr 1fr"],[style*="200px 1fr"],[style*="repeat(7,1fr)"]{grid-template-columns:1fr!important}
-  [style*="repeat(4,1fr)"],[style*="repeat(4, 1fr)"],[style*="repeat(5,1fr)"],[style*="repeat(6,1fr)"]{grid-template-columns:repeat(2,1fr)!important}
-  [style*="columns:3"],[style*="columns:2"]{columns:2!important}
-  [style*="font-size:64px"],[style*="font-size:52px"]{font-size:38px!important}
-  [style*="font-size:44px"],[style*="font-size:40px"]{font-size:30px!important}
-  .h2{font-size:26px!important}
-  [style*="gap:36px;align-items:center"]{flex-direction:column;align-items:stretch!important}
-  [style*="width:660px"],[style*="width:680px"],[style*="width:700px"],[style*="width:1100px"],[style*="width:1240px"]{width:100%!important}
-  .row{flex-wrap:wrap}
-  .xp{grid-template-columns:1fr!important;gap:10px!important}
-  [style*="flex:0 0 380px"]{flex:1 1 100%!important}
-  nav>div:nth-child(2){gap:0!important;font-size:13px!important}
-  nav>div:nth-child(2)>a{padding:6px 9px!important}
-  .sec{padding:28px 16px 32px!important}
-  .glass{padding:22px!important}
-  [style*="justify-content:space-between;padding:20px 24px"]{flex-wrap:wrap;gap:12px}
-  [style*="display:flex"][style*="justify-content:space-between"]{flex-wrap:wrap;gap:12px}
-}
-@media (max-width:420px){
-  [style*="repeat(4,1fr)"],[style*="repeat(4, 1fr)"],[style*="repeat(5,1fr)"]{grid-template-columns:1fr!important}
-}
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <div style="font-family:'Public Sans',Arial,sans-serif;color:#F4F5F6;width:100%;background:radial-gradient(ellipse 70% 30% at 50% 0%,rgba(20,137,222,.18),rgba(5,7,10,0) 70%),radial-gradient(ellipse 50% 20% at 100% 55%,rgba(12,90,151,.14),rgba(5,7,10,0) 70%),#05070a;padding-bottom:40px">
 
-<div style="padding:16px 20px 0">
-  <nav style="max-width:1240px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px 10px 22px;background:rgba(9,12,17,.78);border:1px solid rgba(255,255,255,.10);border-radius:999px;box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 6px 18px rgba(0,0,0,.22)">
-    <a href="index.html" style="font-weight:800;font-size:17px;letter-spacing:-.02em">Yanis Avril</a>
-    <div style="display:flex;gap:4px;font-size:14px;font-weight:600">
-      <a href="index.html" style="color:#C4C9D0;padding:7px 14px">Accueil</a>
-      <a href="projets.html" style="color:#F4F5F6;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);padding:7px 14px;border-radius:999px">Projets</a>
-      <a href="contenu.html" style="color:#C4C9D0;padding:7px 14px">Contenu</a>
-      <a href="photo.html" style="color:#C4C9D0;padding:7px 14px">Photo</a>
-      <a href="parcours.html" style="color:#C4C9D0;padding:7px 14px">Parcours</a>
-    </div>
-    <div style="width:36px;height:36px;border-radius:999px;background:#0C5A97 url(img/9b91fee4879e46bf6ab7fd3305aaa173.jpg) center/cover no-repeat;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700"></div>
+<div style="padding:16px 16px 0">
+  <nav class="menu" aria-label="Menu principal">
+    <a href="index.html" class="nom">Yanis Avril</a>
+    <div class="liens"><a href="index.html">Accueil</a><a href="projets.html" aria-current=page>Projets</a><a href="contenu.html">Vidéos</a><a href="perso.html">Perso</a><a href="parcours.html">Parcours</a></div>
+    <a href="mailto:yanavril1@gmail.com" class="btn pri">Me contacter</a>
   </nav>
 </div>
 
 <!-- En-tête du projet -->
 <header class="sec" style="padding-top:48px">
-  <p style="margin:0 0 28px;font-size:13px;color:#838A92">Projets <span style="margin:0 6px">/</span> <span style="color:#F4F5F6">La Wave au quotidien</span></p>
+  <p style="margin:0 0 28px;font-size:13px;color:#838A92"><a href="projets.html" class="lnkw">Projets</a> <span style="margin:0 6px">/</span> <span style="color:#F4F5F6">La Wave au quotidien</span></p>
   <div style="display:flex;gap:36px;align-items:center">
-    <div style="flex:0 0 220px;aspect-ratio:1/1;border-radius:30px;background:#FFFFFF url(img/cab2813bea00cd526d9e46c9d055a746.png) center/78% no-repeat;box-shadow:0 6px 14px rgba(0,0,0,.44),0 30px 80px rgba(0,0,0,.46)"></div>
+    <div class="embleme" style="flex:0 0 220px;aspect-ratio:1/1;border-radius:30px;background:url(img/cab2813bea00cd526d9e46c9d055a746.png) center/76% no-repeat,radial-gradient(circle at 50% 40%,#12304a,#0b1723 75%);box-shadow:0 6px 14px rgba(0,0,0,.44),0 30px 80px rgba(0,0,0,.46)"></div>
     <div>
       <p class="k" style="color:#4FB4FF">Cofondateur · Cadreur et monteur vidéo · Créateur de contenu</p>
       <h1 style="margin:0 0 14px;font-size:52px;font-weight:700;letter-spacing:-.02em;line-height:1.05">La Wave au quotidien</h1>
       <p class="p" style="font-size:17px;max-width:660px">La Wave est un média indépendant, lancé en mars 2024, qui soutient les jeunes artistes du rap français et les met en lumière à travers des posts, des interviews, des lives et des vidéos.</p>
       <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:18px">
-        <span class="chip">Cadrage</span><span class="chip">Montage</span><span class="chip">Formats courts</span><span class="chip">Animation de live</span><span class="chip">Gestion de projet</span>
+        <span class="chip">Cadrage</span><span class="chip">Montage</span><span class="chip">Formats courts</span><span class="chip">Animation de live</span><span class="chip">Gestion de projet</span><span class="chip">Community management</span>
       </div>
     </div>
   </div>
@@ -110,11 +48,11 @@ nav a{text-decoration:none}
   <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px">
     <div class="glass" style="padding:22px">
       <p class="num">5 500+</p><p class="p" style="margin-top:4px">abonnés cumulés</p>
-      <p style="margin:12px 0 0;font-size:12px;line-height:1.6;color:#838A92">TikTok 2 163 · Instagram 1 711 · X 1 473 · Twitch 121 · YouTube 62</p>
+      <p style="margin:12px 0 0;font-size:12px;line-height:1.6;color:#838A92">TikTok · Instagram · X · Twitch · YouTube</p>
     </div>
     <div class="glass" style="padding:22px">
       <p class="num">11</p><p class="p" style="margin-top:4px">contenus par semaine</p>
-      <p style="margin:12px 0 0;font-size:12px;line-height:1.6;color:#838A92">5 posts Instagram · 1 format court sur Instagram et TikTok · 3 tweets · 1 live et sa rediffusion</p>
+      <p style="margin:12px 0 0;font-size:12px;line-height:1.6;color:#838A92">Posts Instagram · Formats courts · TikTok · Tweets · Live et rediffusion</p>
     </div>
     <div class="glass" style="padding:22px">
       <p class="num">~35</p><p class="p" style="margin-top:4px">lives par an sur Twitch</p>
@@ -127,11 +65,12 @@ nav a{text-decoration:none}
 <!-- Mon rôle -->
 <section class="sec">
   <p class="k">Mon rôle</p>
-  <h2 class="h2">Ce que je fais</h2>
+  <h2 class="h2" style="margin-bottom:14px">Mes missions</h2>
+  <div class="contexte"><p class="p">Je suis cofondateur de La Wave. Avec mon associé, on a créé la direction artistique et l'image de marque du média, pour aider les jeunes artistes à se faire connaître.</p><p class="p">On relaie l'actualité générale, tout en mettant en avant des artistes de niche, en plein développement. Ça passe par des vidéos, des posts, des lives d'écoute et, de plus en plus, des interviews.</p></div>
   <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:14px">
-    <div class="glass" style="padding:22px"><span class="dot" style="background:#4FB4FF"></span><p style="margin:10px 0 8px;font-weight:700;font-size:17px">Cadreur et monteur vidéo</p><p class="p" style="font-size:14px">Interviews d'artistes et formats longs, puis leurs déclinaisons en formats courts pour Instagram et TikTok. Montage sur Premiere Pro.</p><a href="projet-24h-dnd.html" class="lnkw"><p style="margin:12px 0 0;font-size:13px;color:#4FB4FF">Voir 24h avec DND →</p></a></div>
-    <div class="glass" style="padding:22px"><span class="dot" style="background:#1489DE"></span><p style="margin:10px 0 8px;font-weight:700;font-size:17px">Création de contenu</p><p class="p" style="font-size:14px">Animation du live Twitch chaque semaine. Création des vidéos qui annoncent les lives et de contenus autour des artistes.</p></div>
-    <div class="glass" style="padding:22px"><span class="dot" style="background:#9146FF"></span><p style="margin:10px 0 8px;font-weight:700;font-size:17px">Gestion de projet</p><p class="p" style="font-size:14px">Prise de contact avec les artistes, programmation des interviews et suivi des projets, de la préparation à la publication.</p></div>
+    <div class="glass" style="padding:22px"><span class="dot" style="background:#4FB4FF"></span><p style="margin:10px 0 8px;font-weight:700;font-size:17px">Cadreur et monteur vidéo</p><p class="p" style="font-size:14px">Interviews d'artistes et formats longs, puis leurs déclinaisons en formats courts pour Instagram et TikTok. Montage sur Premiere Pro.</p><a href="projet-interviews.html" class="lnkw"><p style="margin:12px 0 0;font-size:13px;color:#4FB4FF">Voir les interviews d'artistes →</p></a></div>
+    <div class="glass" style="padding:22px"><span class="dot" style="background:#F5C842"></span><p style="margin:10px 0 8px;font-weight:700;font-size:17px">Création de contenu</p><p class="p" style="font-size:14px">Animation du live Twitch chaque semaine. Création des vidéos qui annoncent les lives et de contenus autour des artistes.</p></div>
+    <div class="glass" style="padding:22px"><span class="dot" style="background:#9146FF"></span><p style="margin:10px 0 8px;font-weight:700;font-size:17px">Gestion de projet</p><p class="p" style="font-size:14px">Préparation des interviews avec l'équipe et suivi des projets jusqu'à la publication.</p></div>
   </div>
 </section>
 
@@ -163,8 +102,8 @@ nav a{text-decoration:none}
       
     </div>
     <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:14px">
-      <a href="https://www.instagram.com/p/DSIavMJDO2T/" target="_blank" rel="noopener" style="display:flex;gap:12px;text-decoration:none;color:#F4F5F6"><div style="flex:0 0 84px;height:84px;border-radius:13px;background:#0d1a27 url(img/e08722f0ea7c9d0435a109676ac049a6.jpg) center/cover"></div><div><span class="it rd" style="display:inline-block;margin:0 0 6px">Post</span><p style="margin:0;font-size:13px;line-height:1.4;color:#C4C9D0">Waves OTW, les sorties de la semaine</p></div></a>
-      <a href="https://www.instagram.com/reel/DSIfeZejLmX/" target="_blank" rel="noopener" style="display:flex;gap:12px;text-decoration:none;color:#F4F5F6"><div style="flex:0 0 60px;height:106px;border-radius:13px;background:#0d1a27 url(img/032e1d2da5639f51d2f674d75ac0c487.jpg) center/cover"></div><div><span class="it bl" style="display:inline-block;margin:0 0 6px">Format court</span><p style="margin:0;font-size:13px;line-height:1.4;color:#C4C9D0">Annonce du live : écoute du nouveau projet de Mazenko</p></div></a>
+      <a href="https://www.instagram.com/p/DSIavMJDO2T/" target="_blank" rel="noopener" style="display:flex;gap:12px;text-decoration:none;color:#F4F5F6"><div style="flex:0 0 84px;height:112px;border-radius:13px;background:#0d1a27 url(img/mini-waves-otw.jpg) center/cover"></div><div><span class="it rd" style="display:inline-block;margin:0 0 6px">Post</span><p style="margin:0;font-size:13px;line-height:1.4;color:#C4C9D0">Waves OTW, les sorties de la semaine</p></div></a>
+      <a href="https://www.instagram.com/reel/DSIfeZejLmX/" target="_blank" rel="noopener" style="display:flex;gap:12px;text-decoration:none;color:#F4F5F6"><div style="flex:0 0 84px;height:112px;border-radius:13px;background:#0d1a27 url(img/mini-mazenko.jpg) center/cover"></div><div><span class="it bl" style="display:inline-block;margin:0 0 6px">Format court</span><p style="margin:0;font-size:13px;line-height:1.4;color:#C4C9D0">Annonce du live : écoute du nouveau projet de Mazenko</p></div></a>
       <div style="display:flex;gap:12px"><div style="flex:0 0 84px;height:84px;border-radius:13px;background:#1b1030;display:flex;align-items:center;justify-content:center"><svg width="36" height="36" viewBox="0 0 24 24" fill="#9146FF" aria-label="Twitch" style="flex:0 0 auto"><path d="M4.3 2 3 5.3v13.3h4.6V21h2.6l2.4-2.4h3.6L21 13.8V2H4.3zm15 11-2.9 2.9h-4.6l-2.4 2.4v-2.4H5.6V3.7h13.7V13zM15.3 6.9v4.8h-1.7V6.9h1.7zm-4.6 0v4.8H9V6.9h1.7z"/></svg></div><div><span class="it vi" style="display:inline-block;margin:0 0 6px">Live Twitch</span><p style="margin:0;font-size:13px;line-height:1.4;color:#C4C9D0">« Mazenko et ses ennemis », à 23 h 45</p></div></div>
     </div>
   </div>
@@ -177,20 +116,25 @@ nav a{text-decoration:none}
     <a href="contenu.html" class="lnkw"><span style="border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.055);font-weight:600;font-size:14px;padding:10px 18px;border-radius:999px">Tout voir</span></a>
   </div>
   <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:16px">
-    <a href="https://www.tiktok.com/@lawavefr/video/7607514082865843478" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:#F4F5F6"><div style="aspect-ratio:9/16;border-radius:22px;border:1px solid rgba(255,255,255,.10);background:#0d1a27 url(img/9e3b7e1e487a8c0e19bbf274592939ba.jpg) center/cover"></div><p style="margin:10px 0 0;font-weight:700;font-size:14px">La Rvfleuze sur Colors</p><p style="margin:2px 0 0;font-size:12px;color:#838A92">TikTok · 309 K vues · 44,1 K likes</p></a>
-    <a href="https://www.tiktok.com/@lawavefr/video/7582241843736218902" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:#F4F5F6"><div style="aspect-ratio:9/16;border-radius:22px;border:1px solid rgba(255,255,255,.10);background:#0d1a27 url(img/9e9780347832cc5e4285d9708c2d77d4.jpg) center/cover"></div><p style="margin:10px 0 0;font-weight:700;font-size:14px">Monde Libre Cypher</p><p style="margin:2px 0 0;font-size:12px;color:#838A92">TikTok · 37,1 K vues</p></a>
-    <a href="https://www.instagram.com/lawavefr/reel/DMxg3J2omQr/" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:#F4F5F6"><div style="aspect-ratio:9/16;border-radius:22px;border:1px solid rgba(255,255,255,.10);background:#0d1a27 url(img/16bf02f85ffbe17f9499932999bfd118.jpg) center/cover"></div><p style="margin:10px 0 0;font-weight:700;font-size:14px">Playlist Summer Wave</p><p style="margin:2px 0 0;font-size:12px;color:#838A92">Instagram · 5 560 vues</p></a>
-    <a href="https://www.instagram.com/reel/DSIfeZejLmX/" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:#F4F5F6"><div style="aspect-ratio:9/16;border-radius:22px;border:1px solid rgba(255,255,255,.10);background:#0d1a27 url(img/032e1d2da5639f51d2f674d75ac0c487.jpg) center/cover"></div><p style="margin:10px 0 0;font-weight:700;font-size:14px">Mazenko, annonce du live</p><p style="margin:2px 0 0;font-size:12px;color:#838A92">Instagram · 1 255 vues</p></a>
+    <a href="https://www.tiktok.com/@lawavefr/video/7607514082865843478" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:#F4F5F6"><div class="play" style="aspect-ratio:3/4;border-radius:22px;border:1px solid rgba(255,255,255,.10);background:#0d1a27 url(img/mini-rvfleuze.jpg) center/cover"></div><p style="margin:10px 0 0;font-weight:700;font-size:14px">La Rvfleuze sur Colors</p><p style="margin:2px 0 0;font-size:12px;color:#838A92">TikTok · 309 K vues · 44,1 K likes</p></a>
+    <a href="https://www.tiktok.com/@lawavefr/video/7582241843736218902" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:#F4F5F6"><div class="play" style="aspect-ratio:3/4;border-radius:22px;border:1px solid rgba(255,255,255,.10);background:#0d1a27 url(img/mini-monde-libre.jpg) center/cover"></div><p style="margin:10px 0 0;font-weight:700;font-size:14px">Monde Libre Cypher</p><p style="margin:2px 0 0;font-size:12px;color:#838A92">TikTok · 37,1 K vues</p></a>
+    <a href="https://www.instagram.com/lawavefr/reel/DMxg3J2omQr/" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:#F4F5F6"><div class="play" style="aspect-ratio:3/4;border-radius:22px;border:1px solid rgba(255,255,255,.10);background:#0d1a27 url(img/mini-summer-wave.jpg) center/cover"></div><p style="margin:10px 0 0;font-weight:700;font-size:14px">Playlist Summer Wave</p><p style="margin:2px 0 0;font-size:12px;color:#838A92">Instagram · 5 560 vues</p></a>
+    <a href="https://www.instagram.com/reel/DSIfeZejLmX/" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:#F4F5F6"><div class="play" style="aspect-ratio:3/4;border-radius:22px;border:1px solid rgba(255,255,255,.10);background:#0d1a27 url(img/mini-mazenko.jpg) center/cover"></div><p style="margin:10px 0 0;font-weight:700;font-size:14px">Mazenko, annonce du live</p><p style="margin:2px 0 0;font-size:12px;color:#838A92">Instagram · 1 255 vues</p></a>
   </div>
 </section>
 
 <!-- Bas de page projet -->
 <section class="sec" style="padding-bottom:20px">
-  <div class="glass" style="display:flex;align-items:center;justify-content:space-between;padding:20px 24px">
+  <div class="glass" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding:24px 28px">
+    <div><p style="margin:0 0 4px;font-size:22px;font-weight:700">On travaille ensemble ?</p><p class="p" style="font-size:14px">Disponible immédiatement, en CDI ou en CDD.</p></div>
+    <div class="btns"><a href="mailto:yanavril1@gmail.com" class="btn pri">yanavril1@gmail.com</a><a href="cv-yanis-avril.pdf" target="_blank" rel="noopener" class="btn">Télécharger mon CV</a><a href="https://www.linkedin.com/in/yanis-avril-b0a020211/" target="_blank" rel="noopener" class="btn">LinkedIn</a></div>
+  </div>
+  <div class="glass" style="display:flex;align-items:center;justify-content:space-between;padding:20px 24px;margin-top:14px">
     <a href="projets.html" class="lnkw"><span style="font-size:14px;color:#838A92">← Tous les projets</span></a>
     <a href="projet-interviews.html" class="lnkw"><span style="font-size:15px;font-weight:700">Projet suivant : Interviews d'artistes →</span></a>
   </div>
 </section>
 </div>
+<script src="site.js"></script>
 </body>
 </html>
